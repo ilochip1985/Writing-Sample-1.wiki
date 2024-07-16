@@ -21,5 +21,13 @@
 ### Growing Butterflies
 
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=dtNV3tdZklY"> 
+		<img src="https://img.youtube.com/vi/dtNV3tdZklY/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+
+
 [info@directingpaths.com](mailto:info@directingpaths.com)
 
