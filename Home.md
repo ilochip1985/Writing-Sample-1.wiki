@@ -4,7 +4,7 @@
 
 # Table of Contents
 1. [How to Catch a Caterpillar](#How-to-Catch-a-Caterpillar)
-2. [Growing Butterflies](#Growing-Butterflies)
+2. [Growing Butterflies](###-Growing-Butterflies)
 
 
 
@@ -18,7 +18,7 @@
 
 
 # How to Catch a Caterpillar
-# Growing Butterflies
+### Growing Butterflies
 
 
 [info@directingpaths.com](mailto:info@directingpaths.com)
