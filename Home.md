@@ -3,7 +3,7 @@
 
 ## Table of Contents
 1. [How to Catch a Caterpillar](#How-to-Catch-a-Caterpillar)
-2. [Growing Butterflies](###Growing-Butterflies)
+2. [Growing Butterflies](#Growing-Butterflies)
 
 
 ![An Image of a caterpillar.](https://github.com/ilochip1985/Writing-Sample-1/blob/main/IMG_4825.jpeg)
@@ -20,7 +20,7 @@
 
 
 
-### Growing Butterflies
+# Growing Butterflies
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=7hSnpkGyXx4"> 
