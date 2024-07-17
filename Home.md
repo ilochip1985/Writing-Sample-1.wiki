@@ -1,15 +1,23 @@
-# Welcome to the Writing-Sample-1 wiki!
+# Adding Pre-K Unit and Lesson Standards in SAFARI Montage
+
+_Disclaimer: This software documentation and help content on GitHub Wiki was part of a client deliverable. Paula Ilochi is not affiliated with SAFARI Montage in any way. Content in this guide may be incorrect or outdated as of June 1, 2024._
 
 
-## Table of Contents
-1. [How to Catch a Caterpillar](#How-to-Catch-a-Caterpillar)
-2. [Growing Butterflies](#Growing-Butterflies)
+# Table of Contents
+1. [Finding Target Standards](#Finding-Target-Standards)
+2. [Editing Target Standards](#Editing-Target-Standards)
 
 
-![An Image of a caterpillar.](https://github.com/ilochip1985/Writing-Sample-1/blob/main/IMG_4825.jpeg)
 
+# Finding Target Standards
+* Verify that the standards in the Setup sheets are included in the Lesson-level standards. 
+* Fix any errors (no need to document the fixes in the QA Issues sheet). 
+* To edit the target standards in SAFARI, follow these steps: 
+  * Click the three dots icon in the upper right corner of the browser window. 
+  * Choose Edit Target Standards from the menu that appears. 
 
-# How to Catch a Caterpillar
+ 
+
 
 
 | Information type | Description |
