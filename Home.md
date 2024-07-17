@@ -18,7 +18,7 @@ _Disclaimer: This software documentation and help content on GitHub Wiki was par
 
  
 
-
+![Image of Screenshot](https://github.com/ilochip1985/Writing-Sample-1/blob/12b5470ac5fa08bad4f54f107b15bdec4fb3ec7c/Schreen%20shot%201.png)
 
 | Information type | Description |
 --- | ---
